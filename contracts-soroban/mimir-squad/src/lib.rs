@@ -27,10 +27,12 @@ mod test_decimals;
 #[cfg(test)]
 mod test_dust_isolation;
 #[cfg(test)]
+mod test_entitlements;
+#[cfg(test)]
 mod test_fee_rounding;
-#cfg(test)]
+#[cfg(test)]
 mod test_fee_recipient_rotation;
-#cfg(test)]
+#[cfg(test)]
 mod test_frozen_payouts;
 #[cfg(test)]
 mod test_lifecycle;
@@ -41,14 +43,6 @@ mod test_payouts;
 #[cfg(test)]
 mod test_cancellation;
 #[cfg(test)]
-mod test_lifecycle;
-#[cfg(test)]
-mod test_membership_cap;
-#[cfg(test)]
-mod test_payouts;
-#[cfg(test)]
-mod test_cancellation;
-#cfg(test)]
 mod test_conservation_random;
 #[cfg(test)]
 mod test_oracle;
